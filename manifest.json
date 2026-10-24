@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Ad Blocker",
+  "version": "1.1",
+  "description": "Blocks common ad networks, pop-ups and video ads, with a daily-updated blocklist.",
+  "permissions": ["declarativeNetRequest", "storage", "alarms", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "Ad blocker: click to turn on/off", "default_icon": { "16": "icon16.png", "32": "icon32.png" } },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "ads", "enabled": true, "path": "rules.json" }]
+  },
+  "web_accessible_resources": [{ "resources": ["stubs/*.js"], "matches": ["<all_urls>"] }],
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "all_frames": true,
+    "run_at": "document_start"
+  }]
+}

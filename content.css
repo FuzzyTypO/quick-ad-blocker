@@ -1,0 +1,8 @@
+ins.adsbygoogle, [id^="google_ads_iframe"], [id^="div-gpt-ad"], [data-google-query-id],
+iframe[src*="doubleclick.net"], iframe[src*="googlesyndication"], iframe[src*="amazon-adsystem"],
+.OUTBRAIN, [id^="taboola-"], .trc_related_container,
+/* YouTube */
+ytd-ad-slot-renderer, ytd-banner-promo-renderer, ytd-in-feed-ad-layout-renderer,
+ytd-promoted-sparkles-web-renderer, ytd-display-ad-renderer, #player-ads, #masthead-ad,
+.ytp-ad-overlay-container, .ytp-ad-image-overlay, ytd-companion-slot-renderer
+{ display: none !important; }
